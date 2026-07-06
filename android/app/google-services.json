@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125917124149",
+    "project_id": "owhatsapp",
+    "storage_bucket": "owhatsapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125917124149:android:48d677d63621bc140c837c",
+        "android_client_info": {
+          "package_name": "com.example.owhatsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3P5iacnW0fzEePy7ep2U4RvyeSuiqYkk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
